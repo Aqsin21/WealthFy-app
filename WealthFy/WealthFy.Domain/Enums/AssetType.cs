@@ -1,5 +1,4 @@
-﻿
-namespace WealthFy.Domain.Enums
+﻿namespace WealthFy.Domain.Enums
 {
     public enum AssetType:byte
     {

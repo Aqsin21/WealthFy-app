@@ -4,7 +4,7 @@ namespace WealthFy.Domain.Entities
     public class Portfolio
     {
         //Basic Info
-        public int Id { get; set; }
+        public Guid Id { get; set; }
         public Guid UserId { get; set; }
         public required string Name { get; set; } 
         public string? Description { get; set; }
