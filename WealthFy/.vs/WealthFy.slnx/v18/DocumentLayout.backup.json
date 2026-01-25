@@ -1,7 +1,52 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|solutionrelative:wealthfy.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|solutionrelative:wealthfy.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|solutionrelative:wealthfy.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5913EAF-8538-59E3-533C-04847057B022}|WealthFy.Domain\\WealthFy.Domain.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5913EAF-8538-59E3-533C-04847057B022}|WealthFy.Domain\\WealthFy.Domain.csproj|solutionrelative:wealthfy.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.api\\models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|solutionrelative:wealthfy.api\\models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.api\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|solutionrelative:wealthfy.api\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\extension\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\extension\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.api\\extension\\databaseserviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|solutionrelative:wealthfy.api\\extension\\databaseserviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.api\\extension\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{860D9AE6-2123-8BBD-6491-D5F15279FDB6}|WealthFy.API\\WealthFy.API.csproj|solutionrelative:wealthfy.api\\extension\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\services\\concrete\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\services\\concrete\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\services\\abstract\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\services\\abstract\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -18,6 +63,149 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WealthFy.API\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WealthFy.API\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswD4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:37:12.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Program.cs",
+              "RelativeDocumentMoniker": "WealthFy.API\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Program.cs",
+              "RelativeToolTip": "WealthFy.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:28:59.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Extension\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Extension\\ApplicationService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Extension\\ApplicationService.cs",
+              "RelativeToolTip": "WealthFy.Application\\Extension\\ApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:32:15.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Extension\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "WealthFy.API\\Extension\\ApplicationService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Extension\\ApplicationService.cs",
+              "RelativeToolTip": "WealthFy.API\\Extension\\ApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:30:27.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseServiceExtension.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Extension\\DatabaseServiceExtension.cs",
+              "RelativeDocumentMoniker": "WealthFy.API\\Extension\\DatabaseServiceExtension.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Extension\\DatabaseServiceExtension.cs",
+              "RelativeToolTip": "WealthFy.API\\Extension\\DatabaseServiceExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:28:28.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\appsettings.json",
+              "RelativeDocumentMoniker": "WealthFy.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\appsettings.json",
+              "RelativeToolTip": "WealthFy.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-25T13:13:59.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Models\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "WealthFy.API\\Models\\Dtos\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Models\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "WealthFy.API\\Models\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:38:30.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Models\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "WealthFy.API\\Models\\Dtos\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.API\\Models\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "WealthFy.API\\Models\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:38:39.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Concrete\\TokenService.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Services\\Concrete\\TokenService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Concrete\\TokenService.cs",
+              "RelativeToolTip": "WealthFy.Application\\Services\\Concrete\\TokenService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:22:54.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Domain\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "WealthFy.Domain\\Entities\\AppUser.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Domain\\Entities\\AppUser.cs",
+              "RelativeToolTip": "WealthFy.Domain\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:44:50.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Abstract\\ITokenService.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Services\\Abstract\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Abstract\\ITokenService.cs",
+              "RelativeToolTip": "WealthFy.Application\\Services\\Abstract\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:22:40.694Z",
+              "EditorCaption": ""
             }
           ]
         },

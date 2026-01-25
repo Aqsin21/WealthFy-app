@@ -19,7 +19,7 @@ namespace WealthFy.Domain.Entities
         public virtual ICollection<Simulation> Simulations { get; set; } = new List<Simulation>();
         // Computed Property 
         public string FullName => $"{FirstName} {LastName}";
-        protected AppUser() { }
+      
 
     }
 }
