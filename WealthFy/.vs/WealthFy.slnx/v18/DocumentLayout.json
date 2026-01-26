@@ -1,7 +1,36 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\services\\concrete\\genericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\services\\concrete\\genericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\repositories\\concrete\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\repositories\\concrete\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4816155-CB3E-B01B-4B20-A20E6F931137}|WealthFy.Infrastructure\\WealthFy.Infrastructure.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4816155-CB3E-B01B-4B20-A20E6F931137}|WealthFy.Infrastructure\\WealthFy.Infrastructure.csproj|solutionrelative:wealthfy.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\repositories\\abstract\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\repositories\\abstract\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\services\\concrete\\portfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\services\\concrete\\portfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\services\\abstract\\igenericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\services\\abstract\\igenericservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|c:\\users\\hp\\desktop\\wealthfy\\wealthfy\\wealthfy.application\\services\\abstract\\iportfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6301B98-E15A-E419-9DEB-85E01E531344}|WealthFy.Application\\WealthFy.Application.csproj|solutionrelative:wealthfy.application\\services\\abstract\\iportfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -18,6 +47,97 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WealthFy.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "WealthFy.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:33:24.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Repositories\\Concrete\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Repositories\\Concrete\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Repositories\\Concrete\\GenericRepository.cs",
+              "RelativeToolTip": "WealthFy.Application\\Repositories\\Concrete\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:30:09.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Repositories\\Abstract\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Repositories\\Abstract\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Repositories\\Abstract\\IGenericRepository.cs",
+              "RelativeToolTip": "WealthFy.Application\\Repositories\\Abstract\\IGenericRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvxYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:29:56.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenericService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Concrete\\GenericService.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Services\\Concrete\\GenericService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Concrete\\GenericService.cs",
+              "RelativeToolTip": "WealthFy.Application\\Services\\Concrete\\GenericService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:06:02.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IGenericService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Abstract\\IGenericService.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Services\\Abstract\\IGenericService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Abstract\\IGenericService.cs",
+              "RelativeToolTip": "WealthFy.Application\\Services\\Abstract\\IGenericService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:05:49.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PortfolioService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Concrete\\PortfolioService.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Services\\Concrete\\PortfolioService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Concrete\\PortfolioService.cs",
+              "RelativeToolTip": "WealthFy.Application\\Services\\Concrete\\PortfolioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:01:12.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPortfolioService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Abstract\\IPortfolioService.cs",
+              "RelativeDocumentMoniker": "WealthFy.Application\\Services\\Abstract\\IPortfolioService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WealthFy\\WealthFy\\WealthFy.Application\\Services\\Abstract\\IPortfolioService.cs",
+              "RelativeToolTip": "WealthFy.Application\\Services\\Abstract\\IPortfolioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:00:43.47Z",
+              "EditorCaption": ""
             }
           ]
         },

@@ -3,10 +3,9 @@
   <Folder Name="/Src/Core/">
     <Project Path="WealthFy.Application/WealthFy.Application.csproj" />
     <Project Path="WealthFy.Domain/WealthFy.Domain.csproj" />
-  </Folder>
-  <Folder Name="/Src/Infrastructure/">
     <Project Path="WealthFy.Infrastructure/WealthFy.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/Src/Infrastructure/" />
   <Folder Name="/Src/Presentation/">
     <Project Path="WealthFy.API/WealthFy.API.csproj" />
   </Folder>
